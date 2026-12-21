@@ -19,6 +19,10 @@ family:
       - name: efr32fg1p
         socs:
           - name: efr32fg1p133f256gm48
+      - name: efr32fg12p
+        socs:
+          - name: efr32fg12p431f1024gm68
+          - name: efr32fg12p431f1024gl125
       - name: efm32pg12b
         socs:
           - name: efm32pg12b500f1024gl125

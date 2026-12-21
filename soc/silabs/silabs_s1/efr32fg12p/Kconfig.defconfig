@@ -1,0 +1,10 @@
+# Copyright (c) 2026 Alexandre Rey
+# SPDX-License-Identifier: Apache-2.0
+
+if SOC_SERIES_EFR32FG12P
+
+config NUM_IRQS
+	# must be >= the highest interrupt number used
+	default 50
+
+endif

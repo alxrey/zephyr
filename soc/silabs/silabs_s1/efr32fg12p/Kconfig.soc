@@ -1,0 +1,23 @@
+# Copyright (c) 2026 Alexandre Rey
+# SPDX-License-Identifier: Apache-2.0
+
+config SOC_SERIES_EFR32FG12P
+	bool
+	select SOC_FAMILY_SILABS_S1
+	help
+	  Silicon Labs EFR32FG12P (Flex Gecko) Series MCU
+
+config SOC_EFR32FG12P431F1024GM68
+	bool
+	select SOC_SERIES_EFR32FG12P
+
+config SOC_EFR32FG12P431F1024GL125
+	bool
+	select SOC_SERIES_EFR32FG12P
+
+config SOC_SERIES
+	default "efr32fg12p" if SOC_SERIES_EFR32FG12P
+	
+config SOC
+	default "efr32fg12p431f1024gm68" if SOC_EFR32FG12P431F1024GM68
+	default "efr32fg12p431f1024gl125" if SOC_EFR32FG12P431F1024GL125
